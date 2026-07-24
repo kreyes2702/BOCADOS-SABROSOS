@@ -1,4 +1,15 @@
 import { MenuItem, Promotion, Testimonial, FAQItem, GalleryItem } from '../types';
+import empanadaCarneImg from '../assets/images/empanada_carne_1784909133283.jpg';
+import empanadaQuesoImg from '../assets/images/empanada_queso_1784909212303.jpg';
+import deditosQuesoImg from '../assets/images/deditos_queso_tequenos_1784909146655.jpg';
+import corvicheImg from '../assets/images/corviche_platano_pescado_1784909158671.jpg';
+import empanadaPinaImg from '../assets/images/empanada_pina_1784909171171.jpg';
+import miniDonasImg from '../assets/images/mini_donas_glaseadas_1784909183082.jpg';
+import jugoNaranjaImg from '../assets/images/jugo_naranja_fresco_1784909193825.jpg';
+import promoComboFamiliarImg from '../assets/images/promo_combo_familiar_1784909478147.jpg';
+import promoDuoSabrosoImg from '../assets/images/promo_duo_sabroso_1784909491416.jpg';
+import promoDesayunoImg from '../assets/images/promo_desayuno_merienda_1784909502434.jpg';
+import gaseosa500mlImg from '../assets/images/gaseosas_ecuador_500ml_1784909654822.jpg';
 
 export const MENU_ITEMS: MenuItem[] = [
   // SALADOS
@@ -8,7 +19,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: 'salados',
     description: 'Empanadillas doradas y crujientes rellenas de jugosa carne molida sazonada con especias de la casa.',
     price: 1.50,
-    image: 'https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=600&q=80',
+    image: empanadaCarneImg,
     popular: true,
     badge: 'Más Vendido 🌟',
     rating: 4.9,
@@ -17,17 +28,17 @@ export const MENU_ITEMS: MenuItem[] = [
     calories: 220
   },
   {
-    id: 'emp-pollo',
-    name: 'Empanadillas de Pollo & Queso',
+    id: 'emp-queso',
+    name: 'Empanadillas de Queso',
     category: 'salados',
-    description: 'Tierna pechuga de pollo desmechada con suave queso derretido en fina masa hojaldrada.',
+    description: 'Doradas y crujientes empanadillas rellenas con abundante queso blanco artesanal derretido.',
     price: 1.50,
-    image: 'https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=600&q=80',
+    image: empanadaQuesoImg,
     popular: true,
     badge: 'Favorito Familiar ❤️',
     rating: 4.8,
     prepTime: '8 min',
-    ingredients: ['Pollo desmechado', 'Queso mozzarella', 'Masa hojaldrada'],
+    ingredients: ['Queso blanco derretible', 'Masa artesanal hojaldrada', 'Toque de mantequilla'],
     calories: 210
   },
   {
@@ -36,7 +47,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: 'salados',
     description: 'Palitos crocantes dorados a la perfección con generoso corazón de queso blanco derretido.',
     price: 1.25,
-    image: 'https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=600&q=80',
+    image: deditosQuesoImg,
     popular: true,
     badge: 'Clásico Infaltable 🧀',
     rating: 5.0,
@@ -50,7 +61,7 @@ export const MENU_ITEMS: MenuItem[] = [
     category: 'salados',
     description: 'Tradicionales corviches de plátano verde rallado condimentado con maní, rebozado y relleno de pescado fresco.',
     price: 1.75,
-    image: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80',
+    image: corvicheImg,
     popular: true,
     badge: 'Receta Ancestral 🐟',
     rating: 4.9,
@@ -85,35 +96,35 @@ export const MENU_ITEMS: MenuItem[] = [
     badge: 'Sabor Cautivador 🍯',
     rating: 4.9,
     prepTime: '5 min',
-    ingredients: ['Harina', 'Aron de vainilla natural', 'Manjar de leche', 'Glaseado dulce'],
+    ingredients: ['Harina', 'Aroma de vainilla natural', 'Manjar de leche', 'Glaseado dulce'],
     calories: 240
   },
   {
-    id: 'emp-dulce-guayaba',
-    name: 'Empanadillas Dulces Guayaba & Queso',
+    id: 'emp-dulce-pina',
+    name: 'Empanadillas Dulces de Piña',
     category: 'dulces',
-    description: 'Fina masa azucarada rellena con dulce artesanal de guayaba y suave queso crema.',
+    description: 'Fina masa crocante rellena de mermelada artesanal de piña dulce, espolvoreada con azúcar fina.',
     price: 1.50,
-    image: 'https://images.unsplash.com/photo-1587314168485-3236d6710814?auto=format&fit=crop&w=600&q=80',
+    image: empanadaPinaImg,
     popular: true,
-    badge: 'Delicia Tropical 🌺',
+    badge: 'Delicia Tropical 🍍',
     rating: 4.8,
     prepTime: '6 min',
-    ingredients: ['Pasta de guayaba natural', 'Queso crema', 'Toque de canela'],
+    ingredients: ['Mermelada artesanal de piña', 'Masa hojaldrada', 'Toque de azúcar'],
     calories: 215
   },
   {
-    id: 'mini-donas-chocolate',
-    name: 'Mini Donas Glaseadas de Chocolate',
+    id: 'mini-donas-glaseadas',
+    name: 'Mini Donas Glaseadas',
     category: 'dulces',
-    description: 'Suaves mini donas artesanales bañadas en chocolate cobertura y chispas de colores.',
+    description: 'Suaves y esponjosas mini donas artesanales bañadas en glaseado colorido con chispas de dulce.',
     price: 2.50,
-    image: 'https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=600&q=80',
+    image: miniDonasImg,
     popular: false,
-    badge: 'Para Niños 🍩',
+    badge: 'Favorito Dulce 🍩',
     rating: 4.9,
     prepTime: '4 min',
-    ingredients: ['Masa esponjosa', 'Cacao puro 60%', 'Chispas de colores'],
+    ingredients: ['Masa esponjosa', 'Glaseado artesanal', 'Chispas de colores'],
     calories: 260
   },
 
@@ -133,31 +144,31 @@ export const MENU_ITEMS: MenuItem[] = [
     calories: 110
   },
   {
-    id: 'jugo-naranjilla',
-    name: 'Jugo Natural de Naranjilla / Maracuyá',
+    id: 'jugo-naranja',
+    name: 'Jugo Natural de Naranja',
     category: 'bebidas',
-    description: 'Refrescante jugo cítrico artesanal preparado al instante, súper refrescante.',
+    description: 'Refrescante jugo 100% natural de naranjas frescas recién exprimidas con hielo.',
     price: 1.50,
-    image: 'https://images.unsplash.com/photo-1613478223719-2ab802602423?auto=format&fit=crop&w=600&q=80',
+    image: jugoNaranjaImg,
     popular: true,
-    badge: 'Refrescante 🍊',
+    badge: '100% Cítrico 🍊',
     rating: 4.8,
     prepTime: '3 min',
-    ingredients: ['Naranjilla / Maracuyá', 'Hielo', 'Toque de lima'],
+    ingredients: ['Naranjas frescas seleccionadas', 'Hielo artesanal'],
     calories: 105
   },
   {
     id: 'gaseosas',
     name: 'Gaseosa Helada 500ml',
     category: 'bebidas',
-    description: 'Tus sodas favoritas servidas bien frías en botella o vaso con hielo y rodaja de limón.',
+    description: 'Tus gaseosas favoritas bien frías de 500ml (Coca-Cola, Fanta, Sprite, Pepsi) servidas con hielo.',
     price: 1.25,
-    image: 'https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=600&q=80',
+    image: gaseosa500mlImg,
     popular: false,
     badge: 'Fría 🧊',
     rating: 4.6,
     prepTime: '1 min',
-    ingredients: ['Gaseosa a elección', 'Hielo'],
+    ingredients: ['Coca-Cola, Fanta, Sprite o Pepsi 500ml', 'Hielo artesanal'],
     calories: 140
   },
   {
@@ -181,24 +192,24 @@ export const PROMOTIONS: Promotion[] = [
     id: 'promo-combo-familiar',
     title: 'Combo Familiar "Gran Bocado"',
     subtitle: 'La combinación perfecta para compartir en familia',
-    description: 'Incluye 4 Empanadillas artesanales (Carne o Pollo) + 6 Deditos de queso derretido + 2 Pancitos dulces + 1 Litro de Jugo Natural a elección.',
+    description: 'Incluye 4 Empanadillas artesanales (Carne o Queso) + 6 Deditos de queso derretido + 2 Pancitos dulces + 1 Litro de Jugo Natural a elección.',
     originalPrice: 12.00,
     discountPrice: 8.99,
     discountPercent: 25,
     badge: '🔥 Súper Oferta 25% OFF',
-    image: 'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=700&q=80',
+    image: promoComboFamiliarImg,
     itemsIncluded: ['4 Empanadillas', '6 Deditos de queso', '2 Pancitos dulces', '1L Jugo natural']
   },
   {
     id: 'promo-pareja',
     title: 'Dúo Sabroso',
     subtitle: 'Ideales para tardes de antojo o trabajo',
-    description: '2 Empanadillas de carne + 4 Deditos de queso + 2 Jugos naturales helados de mora o naranjilla.',
+    description: '2 Empanadillas de carne + 4 Deditos de queso + 2 Jugos naturales helados de naranja o mora.',
     originalPrice: 6.50,
     discountPrice: 4.99,
     discountPercent: 23,
     badge: '⭐ Mas Pedido',
-    image: 'https://images.unsplash.com/photo-1561758033-d89a9ad46330?auto=format&fit=crop&w=700&q=80',
+    image: promoDuoSabrosoImg,
     itemsIncluded: ['2 Empanadillas', '4 Deditos de queso', '2 Jugos naturales']
   },
   {
@@ -210,7 +221,7 @@ export const PROMOTIONS: Promotion[] = [
     discountPrice: 2.99,
     discountPercent: 20,
     badge: '🥐 Promo del Día',
-    image: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=80',
+    image: promoDesayunoImg,
     itemsIncluded: ['6 Pancitos calientes', '1 Café especial']
   }
 ];
@@ -230,7 +241,7 @@ export const TESTIMONIALS: Testimonial[] = [
     id: 'test-2',
     name: 'Roberto Gómez',
     role: 'Vecino del Barrio',
-    comment: 'Los corviches de plátano verde con maní son auténticos, crujientes por fuera y suavitos por dentro. Además el pedido por WhatsApp llega en menos de 20 minutos.',
+    comment: 'Los corviches de plátano verde con maní y pescado son auténticos, crujientes por fuera y suavitos por dentro. Además el pedido por WhatsApp llega volando.',
     rating: 5,
     avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=80',
     date: 'Hace 1 semana',
@@ -250,11 +261,11 @@ export const TESTIMONIALS: Testimonial[] = [
     id: 'test-4',
     name: 'Santiago Andrade',
     role: 'Estudiante Universitario',
-    comment: 'Los pancitos dulces recién salidos del horno con un café pasado son la mejor recarga de energía durante las tardes de estudio. ¡Súper recomendado!',
+    comment: 'Las empanadillas de piña con un vaso de jugo de naranja heladito son la mejor recarga de energía durante las tardes. ¡Súper recomendado!',
     rating: 5,
     avatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80',
     date: 'Hace 5 días',
-    favoriteDish: 'Pancitos Dulces Glaseados'
+    favoriteDish: 'Empanadillas de Piña'
   }
 ];
 
@@ -291,7 +302,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     id: 'gal-1',
     title: 'Empanadillas Recién Fritas',
     category: 'bocadillos',
-    imageUrl: 'https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=800&q=80',
+    imageUrl: empanadaCarneImg,
     caption: 'Masa dorada y crujiente elaborada todas las mañanas.'
   },
   {
@@ -305,7 +316,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     id: 'gal-3',
     title: 'Deditos con Queso Estirado',
     category: 'bocadillos',
-    imageUrl: 'https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=800&q=80',
+    imageUrl: deditosQuesoImg,
     caption: 'Sabor inolvidable que se derrite en tu boca.'
   },
   {
@@ -324,9 +335,10 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: 'gal-6',
-    title: 'Jugos Naturales Helados',
+    title: 'Jugo Natural de Naranja Helado',
     category: 'bocadillos',
-    imageUrl: 'https://images.unsplash.com/photo-1553530666-ba11a7da3888?auto=format&fit=crop&w=800&q=80',
-    caption: 'Frutas seleccionadas licuadas al instante.'
+    imageUrl: jugoNaranjaImg,
+    caption: 'Naranjas seleccionadas recién exprimidas al instante.'
   }
 ];
+
