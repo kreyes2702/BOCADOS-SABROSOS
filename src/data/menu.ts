@@ -10,6 +10,7 @@ import promoComboFamiliarImg from '../assets/images/promo_combo_familiar_1784909
 import promoDuoSabrosoImg from '../assets/images/promo_duo_sabroso_1784909491416.jpg';
 import promoDesayunoImg from '../assets/images/promo_desayuno_merienda_1784909502434.jpg';
 import gaseosa500mlImg from '../assets/images/gaseosas_ecuador_500ml_1784909654822.jpg';
+import panEnroladoImg from '../assets/images/panes_enrolados_mantecados_1784909915795.jpg';
 
 export const MENU_ITEMS: MenuItem[] = [
   // SALADOS
@@ -71,17 +72,17 @@ export const MENU_ITEMS: MenuItem[] = [
   },
   {
     id: 'pancitos-sal',
-    name: 'Pancitos de Sal Calientitos (Portio/6)',
+    name: 'Pancitos de Sal (Porción/6)',
     category: 'salados',
-    description: 'Suaves y esponjosos panecillos salados horneados con mantequilla artesanal y un toque de ajonjolí.',
+    description: 'Tradicionales panes enrolados y mantecados recién horneados, suaves, doraditos y con rico sabor a mantequilla.',
     price: 2.00,
-    image: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&q=80',
+    image: panEnroladoImg,
     popular: false,
     badge: 'Recién Horneado 🥖',
-    rating: 4.7,
+    rating: 4.8,
     prepTime: '5 min',
-    ingredients: ['Harina de trigo premium', 'Mantequilla', 'Sal marina', 'Sésamo'],
-    calories: 180
+    ingredients: ['Harina de trigo premium', 'Mantequilla artesanal', 'Toque de manteca tradicional', 'Sal marina'],
+    calories: 195
   },
 
   // DULCES
