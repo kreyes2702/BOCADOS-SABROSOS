@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Nunito', 'Poppins', sans-serif;
+  }
+
+  h1, h2, h3, h4, .font-fredoka {
+    font-family: 'Fredoka', 'Poppins', sans-serif;
+  }
+}
+
+:root {
+  --color-primary-yellow: #FFC107;
+  --color-primary-orange: #FF9800;
+  --color-tomato-red: #E53935;
+  --color-warm-brown: #5D4037;
+  --color-cream-bg: #FFF8E7;
+  --color-fresh-green: #4CAF50;
+}
+
+/* Custom animations */
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(2deg); }
+}
+
+@keyframes pulseSlow {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.04); }
+}
+
+@keyframes bounceSoft {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: float 5s ease-in-out 1.5s infinite;
+}
+
+.animate-pulse-slow {
+  animation: pulseSlow 3s ease-in-out infinite;
+}
+
+.animate-bounce-soft {
+  animation: bounceSoft 2s ease-in-out infinite;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FFF8E7;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: #1a1512;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #FF9800;
+  border-radius: 9999px;
+  border: 2px solid #FFF8E7;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #E53935;
+  border-color: #1a1512;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #E53935;
+}
+
+/* Glassmorphism soft card styling */
+.glass-card {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 152, 0, 0.15);
+}
+
+.dark .glass-card {
+  background: rgba(40, 30, 24, 0.85);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(229, 57, 53, 0.2);
+}
+

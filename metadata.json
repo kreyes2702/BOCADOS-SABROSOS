@@ -1,0 +1,6 @@
+{
+  "name": "Bocados Sabrosos",
+  "description": "Restaurante familiar de bocadillos dulces y salados. Pequeños bocados, grandes sabores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
